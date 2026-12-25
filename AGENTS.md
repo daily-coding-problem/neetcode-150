@@ -11,4 +11,4 @@ bellows verify --repository daily-coding-problem/neetcode-150 --base origin/main
 
 It runs the checks in `.bellows.yml` inside the Flox environment in `.flox/`: Black 25.11.0 in check mode, and the unit tests on uv's Python 3.9.
 
-Keep Black pinned at 25.11.0, the version the merge check runs.
+Keep Black at 25.11.0 in `.bellows.yml`: it is the last release that runs on Python 3.9.
