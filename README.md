@@ -1,11 +1,23 @@
-# NeetCode 150 Solutions
-[![License: PolyForm Shield 1.0.0](https://img.shields.io/badge/License-PolyForm%20Shield%201.0.0-blue.svg)](https://polyformproject.org/licenses/shield/1.0.0/)
+<h1>
+  <img src="brand/logo.svg" width="44" height="44" align="absmiddle" alt=""> NeetCode 150
+</h1>
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pytest](https://img.shields.io/badge/-Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![LeetCode](https://img.shields.io/badge/-LeetCode-FF4B00?style=flat-square&logo=leetcode&logoColor=white)
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="brand/banner.png">
+    <img src="brand/banner.gif" width="800" alt="NeetCode 150, solutions in Python, each with its own test: six topics from Arrays and Hashing to Linked Lists.">
+  </picture>
+</p>
 
-This is a repository that contains solutions to all of 🗺️ [NeetCode's Road Map](https://neetcode.io/roadmap).
+<p>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-code-DDD7F4?style=flat-square&labelColor=211B42&logo=python&logoColor=DDD7F4" alt="Written in Python"></a>
+  <a href="README.md#test"><img src="https://img.shields.io/badge/unittest-tests-DDD7F4?style=flat-square&labelColor=211B42" alt="Tested with unittest"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Black-format-DDD7F4?style=flat-square&labelColor=211B42" alt="Formatted with Black"></a>
+  <a href=".flox/env/manifest.toml"><img src="https://img.shields.io/badge/Flox-dev%20env-DDD7F4?style=flat-square&labelColor=211B42" alt="Developed and checked with Flox"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/PolyForm%20Shield%201.0.0-license-DDD7F4?style=flat-square&labelColor=211B42" alt="PolyForm Shield 1.0.0 license"></a>
+</p>
+
+Forty-one Python solutions from <a href="https://neetcode.io/roadmap">NeetCode’s Road Map</a>, grouped by topic, each with its own test.
 
 ## Folder Structure
 
