@@ -1,0 +1,10 @@
+{
+  "name": "neetcode-150-banner",
+  "private": true,
+  "scripts": {
+    "build": "node kit.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "26.3.0"
+  }
+}
