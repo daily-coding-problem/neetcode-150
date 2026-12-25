@@ -1,4 +1,4 @@
-# NeetCode 150 Solutions [![Python Unit Tests](https://github.com/daily-coding-problem/neetcode-150/actions/workflows/python-unittests.yml/badge.svg)](https://github.com/daily-coding-problem/neetcode-150/actions/workflows/python-unittests.yml) [![Format Check](https://github.com/daily-coding-problem/neetcode-150/actions/workflows/format-check.yml/badge.svg)](https://github.com/daily-coding-problem/neetcode-150/actions/workflows/format-check.yml)
+# NeetCode 150 Solutions
 [![License: PolyForm Shield 1.0.0](https://img.shields.io/badge/License-PolyForm%20Shield%201.0.0-blue.svg)](https://polyformproject.org/licenses/shield/1.0.0/)
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -39,6 +39,20 @@ python -m unittest discover -s . -p "*.py"
 
 - `-s`: Specifies the start directory for discovery (`.` means the current directory)
 - `-p`: Specifies the pattern of Python files to search for tests (in this case `*.py` meaning all `.py` files)
+
+The maintainers also run the format check and the unit tests with Bellows, their local check runner. It needs [Flox](https://flox.dev) and Bellows on your computer; the check fetches Black 25.11.0 itself. Bellows checks committed changes only, so commit first. Refresh `origin/main`, then run:
+
+```bash
+git fetch origin
+bellows verify --repository daily-coding-problem/neetcode-150 --base origin/main --profile local
+```
+
+The command runs the two checks in `.bellows.yml` inside the Flox environment in `.flox/`:
+
+- Format: Black 25.11.0 in check mode over the whole repository.
+- Unit tests: `python -m unittest discover` on Python 3.9, managed by uv.
+
+The hosted GitHub format check ran by itself on every push and pull request, on Ubuntu, and showed its result beside the pull request. The hosted unit test workflow ran on pushes to `main` and on pull requests into `main`, on the newest Python 3.x. Bellows runs only when someone runs it on their own computer, on Python 3.9, and it posts no status on pull requests.
 
 ## _Why Python for Coding Interviews?_
 
