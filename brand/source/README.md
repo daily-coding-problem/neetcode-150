@@ -11,4 +11,4 @@ npx @puppeteer/browsers install chrome-headless-shell@stable
 CHROME="/path/printed/above" npm run build
 ```
 
-`assets/` holds the Daily Coding Problem avatar and the Geist fonts, under the SIL Open Font License in `assets/GEIST-LICENSE.txt`.
+`assets/` holds the Daily Coding Problem avatar and the Geist Mono and Libre Franklin fonts, under the SIL Open Font License in `assets/GEIST-LICENSE.txt` and `assets/LibreFranklin-OFL.txt`.
