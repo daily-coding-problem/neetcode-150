@@ -10,11 +10,11 @@
 </p>
 
 <p>
-  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-code-DDD7F4?style=flat-square&labelColor=211B42&logo=python&logoColor=DDD7F4" alt="Written in Python"></a>
-  <a href="README.md#test"><img src="https://img.shields.io/badge/unittest-tests-DDD7F4?style=flat-square&labelColor=211B42" alt="Tested with unittest"></a>
-  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Black-format-DDD7F4?style=flat-square&labelColor=211B42" alt="Formatted with Black"></a>
-  <a href=".flox/env/manifest.toml"><img src="https://img.shields.io/badge/Flox-dev%20env-DDD7F4?style=flat-square&labelColor=211B42" alt="Developed and checked with Flox"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/PolyForm%20Shield%201.0.0-license-DDD7F4?style=flat-square&labelColor=211B42" alt="PolyForm Shield 1.0.0 license"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-code-FFCDB8?style=flat-square&labelColor=17121F&logo=python&logoColor=FFCDB8" alt="Written in Python"></a>
+  <a href="README.md#test"><img src="https://img.shields.io/badge/unittest-tests-FFCDB8?style=flat-square&labelColor=17121F" alt="Tested with unittest"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Black-format-FFCDB8?style=flat-square&labelColor=17121F" alt="Formatted with Black"></a>
+  <a href=".flox/env/manifest.toml"><img src="https://img.shields.io/badge/Flox-dev%20env-FFCDB8?style=flat-square&labelColor=17121F" alt="Developed and checked with Flox"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/PolyForm%20Shield%201.0.0-license-FFCDB8?style=flat-square&labelColor=17121F" alt="PolyForm Shield 1.0.0 license"></a>
 </p>
 
 Forty-one Python solutions from <a href="https://neetcode.io/roadmap">NeetCode’s Road Map</a>, grouped by topic, each with its own test.
